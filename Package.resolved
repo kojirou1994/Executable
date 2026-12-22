@@ -1,13 +1,13 @@
 {
-  "originHash" : "b225173f6a5be11e158bc046c401504fe1c55c6cbe9a75c3616d28398dc50c4b",
+  "originHash" : "e99122892cad1d3ea388c5c536cc016e0be19477767c28937c8e401e1c97fa01",
   "pins" : [
     {
       "identity" : "cutility",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/kojirou1994/CUtility.git",
       "state" : {
-        "revision" : "17371ede716e146d37e43764c4be50be0561f19b",
-        "version" : "0.8.3"
+        "revision" : "c64f18fd5c9110346930fa0f6e96ca59081ad020",
+        "version" : "0.9.3"
       }
     },
     {
@@ -25,7 +25,7 @@
       "location" : "https://github.com/kojirou1994/LittleC.git",
       "state" : {
         "branch" : "main",
-        "revision" : "1aeec5ef8785832971567c43edf2fdbe5a05547d"
+        "revision" : "5ee1ec06e32c244771d50f431fe2c7fb15574c12"
       }
     },
     {
@@ -47,21 +47,12 @@
       }
     },
     {
-      "identity" : "swift-system",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/apple/swift-system.git",
-      "state" : {
-        "revision" : "7c6ad0fc39d0763e0b699210e4124afd5041c5df",
-        "version" : "1.6.4"
-      }
-    },
-    {
       "identity" : "systemup",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/kojirou1994/SystemUp.git",
       "state" : {
         "branch" : "main",
-        "revision" : "e531d208bb505da30511d3f7d3d7ea14bbd28d2b"
+        "revision" : "fab1b83e2e55829e7728ef4d83bbc21ad372b0f4"
       }
     }
   ],

@@ -1,11 +1,11 @@
-// swift-tools-version: 6.3
+// swift-tools-version: 6.4
 
 import PackageDescription
 
 let package = Package(
   name: "Executable",
   platforms: [
-    .macOS(.v11),
+    .macOS(.v14),
   ],
   products: [
     .library(name: "ExecutableDescription", targets: ["ExecutableDescription"]),
